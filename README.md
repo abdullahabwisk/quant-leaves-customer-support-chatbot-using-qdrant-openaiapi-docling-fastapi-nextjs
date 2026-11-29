@@ -123,7 +123,7 @@ Before running this project, ensure you have:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/AbdullahKhanASI/quant-leaves-customer-support-chatbot-using-qdrant-openaiapi-docling-fastapi-nextjs.git
+git clone https://github.com/abdullahabwisk/quant-leaves-customer-support-chatbot-using-qdrant-openaiapi-docling-fastapi-nextjs.git
 cd quant-leaves-customer-support-chatbot-using-qdrant-openaiapi-docling-fastapi-nextjs
 ```
 
